@@ -1,4 +1,5 @@
 # SEC EDGAR MCP Server Requirements
 # Install with: pip install -r requirements.txt
 
-mcp>=1.2.0
+# Pinned below 2.0: the v2 SDK removed mcp.server.fastmcp, which this server uses.
+mcp>=1.2.0,<2
